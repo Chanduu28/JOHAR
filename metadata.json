@@ -1,0 +1,6 @@
+{
+  "name": "JOHAR",
+  "description": "Discover Jharkhand. Naturally. Eco-tourism, culture, heritage, waterfalls, stays, food, and personalized travel planning.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
